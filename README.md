@@ -97,3 +97,11 @@ api-support-testing-workbench/
 ## Author
 
 Built as a practical QA and API automation portfolio project.
+
+## Test Evidence
+
+### Pytest Results
+![Pytest Results](screenshots/pytest-results.png)
+
+### GitHub Actions CI
+![GitHub Actions](screenshots/github-actions.png)
